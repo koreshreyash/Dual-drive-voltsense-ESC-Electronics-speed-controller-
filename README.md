@@ -50,7 +50,13 @@ The system continuously monitors battery voltage to improve power management, pr
 | Maximum Current | 43A per Channel |
 | Battery Monitoring | Yes |
 | Voltage Protection | Yes |
+| Current Protection | Yes |
 | Reverse Protection | Yes |
+| bluetooth | Yes |
+| Wifi | Yes |
+| Test button | Yes |
+| Indicators | Yes |
+| Buzzer | Yes |
 
 ---
 
